@@ -1,6 +1,5 @@
 /hoa_env
-.env
-__pycache__/
-*.py[cod]
-.vscode
+/env
+/.vscode
 .qodo
+celerybeat-schedule

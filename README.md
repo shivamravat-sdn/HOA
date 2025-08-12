@@ -1,2 +1,1 @@
-# HOA-Ai-work
-AI part of HOA project
+# Hoa_ai_platform
