@@ -1,0 +1,6 @@
+/hoa_env
+.env
+__pycache__/
+*.py[cod]
+.vscode
+.qodo
